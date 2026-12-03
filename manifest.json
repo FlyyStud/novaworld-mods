@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03T11:05:10.358Z",
+  "version": "2026-12-03T11:10:57.046Z",
   "forge": {
     "version": "1.20.1-47.3.0",
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-installer.jar",
@@ -221,12 +221,6 @@
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/nationrepair-1.0.0.jar",
       "size": 49566,
       "sha1": "ba56adad9b3b812fdaeed413c063beef756cab4d"
-    },
-    {
-      "path": "mods/nationui-1.0.0 - Copie.jar",
-      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/nationui-1.0.0%20-%20Copie.jar",
-      "size": 702983,
-      "sha1": "16009c8c21e7f25ce7d4c9e6d446439cfa88d1da"
     },
     {
       "path": "mods/nationui-1.0.0.jar",
