@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03T12:01:19.282Z",
+  "version": "2026-12-08T18:39:43.803Z",
   "forge": {
     "version": "1.20.1-47.3.0",
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-installer.jar",
@@ -29,6 +29,12 @@
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/BadOptimizations-2.4.1-1.20.1.jar",
       "size": 460234,
       "sha1": "304007dcb0fb15ed1a1bc3771736470dafc5be0f"
+    },
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/BadOptimizations-3.0.1-1.20.1.jar",
+      "size": 444649,
+      "sha1": "959ca433a73c221422109a0dd02fd0a6ec75fd3a"
     },
     {
       "path": "mods/botarium-forge-1.20.1-2.3.4.jar",
@@ -97,16 +103,34 @@
       "sha1": "bdaea06e0900a21d01b47389f256c99875f5824e"
     },
     {
+      "path": "mods/fusion-1.3.17-forge-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/fusion-1.3.17-forge-mc1.20.1.jar",
+      "size": 1158543,
+      "sha1": "b39e99583d30acf9fabf72b74915c052094ff3ad"
+    },
+    {
       "path": "mods/geckolib-forge-1.20.1-4.8.4.jar",
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/geckolib-forge-1.20.1-4.8.4.jar",
       "size": 1038209,
       "sha1": "81982cc287f80ffabb2fd36d22cc95e4255c739d"
     },
     {
+      "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/geckolib-forge-1.20.1-4.8.6.jar",
+      "size": 1045192,
+      "sha1": "ca68c29d37e658d25e4281194b2b94d980268d89"
+    },
+    {
       "path": "mods/jei-1.20.1-forge-15.56.0.205.jar",
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/jei-1.20.1-forge-15.56.0.205.jar",
       "size": 1778129,
       "sha1": "7f64b7f8fde7f001ef054dabe3618a8780ba2650"
+    },
+    {
+      "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/jei-1.20.1-forge-15.75.0.244.jar",
+      "size": 6629966,
+      "sha1": "b937806f542099faf1b8df9b88ab425158a55183"
     },
     {
       "path": "mods/JustEnoughGuns-0.14.5-1.20.1.jar",
@@ -119,6 +143,12 @@
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/kotlinforforge-4.12.0-all.jar",
       "size": 7442998,
       "sha1": "962fdb760409d6d71cbf079235f1ca94e3863a22"
+    },
+    {
+      "path": "mods/kotlinforforge-4.13.0-all.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/kotlinforforge-4.13.0-all.jar",
+      "size": 8131545,
+      "sha1": "f751c96d858698ddf944cdf45badd0065ddf7e8d"
     },
     {
       "path": "mods/letsdo-API-forge-1.2.15-forge.jar",
@@ -187,16 +217,40 @@
       "sha1": "5a2302318278bd74e1df56f2a2a34a7112047c8c"
     },
     {
+      "path": "mods/mekmissiles-FORGE-1.6.0-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/mekmissiles-FORGE-1.6.0-1.20.1.jar",
+      "size": 454943,
+      "sha1": "00b8a25b14264ee6d7c2e4223de8f9a9b3110067"
+    },
+    {
+      "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/mezz_config-1.20.1-forge-0.7.1.jar",
+      "size": 387068,
+      "sha1": "10e5446b633bd264e5e61de8e115f6dac4d8062d"
+    },
+    {
       "path": "mods/mnwe-FORGE-1.7.1-1.20.1.jar",
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/mnwe-FORGE-1.7.1-1.20.1.jar",
       "size": 343167,
       "sha1": "fa966ca091f892154ef962b5008408f2b820cecd"
     },
     {
+      "path": "mods/mnwe-FORGE-1.8.1-1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/mnwe-FORGE-1.8.1-1.20.1.jar",
+      "size": 397513,
+      "sha1": "5c9b47bd98f31a543a87665e9c73e0d9f35c1481"
+    },
+    {
       "path": "mods/moonlight-1.20-2.16.37-forge.jar",
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/moonlight-1.20-2.16.37-forge.jar",
       "size": 1421904,
       "sha1": "1e73f140e59bd76508e464bf2506fffe362b5e6b"
+    },
+    {
+      "path": "mods/moonlight-1.20-2.16.39-forge.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/moonlight-1.20-2.16.39-forge.jar",
+      "size": 1423451,
+      "sha1": "12405de298c0d6c8ba53effdc5c8f28edee3aadc"
     },
     {
       "path": "mods/nationbox-1.0.0 - Copie.jar",
@@ -269,6 +323,12 @@
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/supermartijn642corelib-1.1.25a-forge-mc1.20.1.jar",
       "size": 559829,
       "sha1": "a98686fb8c9cb2725405d18a314df19087c2ff8b"
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar",
+      "size": 783485,
+      "sha1": "e2218c2f3381f395149f40a72aa8598a3c6f70e6"
     },
     {
       "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
