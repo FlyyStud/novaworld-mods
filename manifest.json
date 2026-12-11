@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11T17:55:54.620Z",
+  "version": "2026-12-11T18:01:50.484Z",
   "forge": {
     "version": "1.20.1-47.3.0",
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-installer.jar",
@@ -79,6 +79,12 @@
       "sha1": "26f615fd35f652021f5b0f1cba68afa7d578fe15"
     },
     {
+      "path": "mods/Forgematica-0.1.13-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/Forgematica-0.1.13-mc1.20.1.jar",
+      "size": 997501,
+      "sha1": "d235d2ac0ce0143425d4d1e3d9a32d32fc994a93"
+    },
+    {
       "path": "mods/framework-forge-1.20.1-0.8.0.jar",
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/framework-forge-1.20.1-0.8.0.jar",
       "size": 383868,
@@ -143,6 +149,12 @@
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/letsdo-vinery-forge-1.4.41.jar",
       "size": 2041283,
       "sha1": "68ed3fa9524bef601064f49f60a30423db2f8fdc"
+    },
+    {
+      "path": "mods/MaFgLib-0.1.14-mc1.20.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/MaFgLib-0.1.14-mc1.20.1.jar",
+      "size": 521709,
+      "sha1": "fd18a3d8a9a72ee27cbb709a88c061b2347d2244"
     },
     {
       "path": "mods/mcw-doors-1.1.5-mc1.20.1forge.jar",
