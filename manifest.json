@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13T19:50:48.582Z",
+  "version": "2026-12-13T20:46:27.979Z",
   "forge": {
     "version": "1.20.1-47.3.0",
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-installer.jar",
@@ -203,6 +203,12 @@
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/moonlight-1.20-2.16.37-forge.jar",
       "size": 1421904,
       "sha1": "1e73f140e59bd76508e464bf2506fffe362b5e6b"
+    },
+    {
+      "path": "mods/nationarmor-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/nationarmor-1.0.1.jar",
+      "size": 5311,
+      "sha1": "64ba3d3d2dc30e588d1373bc067f487adbbc5140"
     },
     {
       "path": "mods/nationbox-1.0.0.jar",
