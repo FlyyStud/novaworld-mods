@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13T20:46:27.979Z",
+  "version": "2026-12-14T18:05:22.438Z",
   "forge": {
     "version": "1.20.1-47.3.0",
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-installer.jar",
@@ -231,8 +231,8 @@
     {
       "path": "mods/nationui-2026.12.13.jar",
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/nationui-2026.12.13.jar",
-      "size": 807426,
-      "sha1": "2051d99f3de8d31279b31b34c8fb095017580a31"
+      "size": 814261,
+      "sha1": "141c6266431495f5ffcf97deae0dd9632f181a50"
     },
     {
       "path": "mods/rechiseled-1.2.6-forge-mc1.20.1.jar",
