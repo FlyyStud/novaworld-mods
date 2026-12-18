@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-17T22:23:13.722Z",
+  "version": "2026-12-18T18:38:13.385Z",
   "forge": {
     "version": "1.20.1-47.3.0",
     "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.3.0/forge-1.20.1-47.3.0-installer.jar",
@@ -217,16 +217,16 @@
       "sha1": "0503b6b098ccaf676a7b280cf122ce63ace35a2b"
     },
     {
-      "path": "mods/nationrepair-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/nationrepair-1.0.0.jar",
-      "size": 49566,
-      "sha1": "087e4e2330006e789f311ea45122957c78183c51"
+      "path": "mods/nationrepair-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/nationrepair-1.0.1.jar",
+      "size": 49590,
+      "sha1": "7abee59a855966b65c731db51396b7f48fe30b5f"
     },
     {
       "path": "mods/nationui-2026.12.14.jar",
       "url": "https://raw.githubusercontent.com/FlyyStud/novaworld-mods/main/mods/nationui-2026.12.14.jar",
-      "size": 839323,
-      "sha1": "d221d45d7bc65c1796ff1cef7b6d4cbb68091ea0"
+      "size": 839849,
+      "sha1": "9dfd1a68a82a8c49d3b660fcef67c9fb03b08673"
     },
     {
       "path": "mods/rechiseled-1.2.6-forge-mc1.20.1.jar",
